@@ -1,0 +1,10 @@
+{
+  "words": [
+    {"word": "cat", "translation": "кот"},
+    {"word": "dog", "translation": "собака"},
+    {"word": "book", "translation": "книга"},
+    {"word": "apple", "translation": "яблоко"},
+    {"word": "house", "translation": "дом"}
+  ],
+  "history": []
+}
