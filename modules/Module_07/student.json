@@ -1,0 +1,10 @@
+{
+  "student": "Anna",
+  "level": "B2",
+  "scores": [
+    85,
+    90,
+    80
+  ],
+  "active": true
+}

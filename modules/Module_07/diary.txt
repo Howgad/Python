@@ -1,0 +1,3 @@
+Day 1: started Python
+Day 2: learned files
+Day 3: finished homework
